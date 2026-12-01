@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content="..">
+    <title>Manage Categories | ShopEase Admin</title>
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="container page">
+    <h1 class="page-title">Manage Categories</h1>
+    <nav class="admin-nav">
+        <a href="index.html" class="">Dashboard</a>
+        <a href="products.html" class="">Products</a>
+        <a href="orders.html" class="">Orders</a>
+        <a href="categories.html" class="active">Categories</a>
+    </nav>
+    <div class="two-col">
+        <div class="card table-wrap">
+            <table class="table">
+                <thead><tr><th>Name</th><th>Description</th><th>Products</th><th class="text-right">Actions</th></tr></thead>
+                <tbody id="rows"></tbody>
+            </table>
+        </div>
+        <div class="card">
+            <h3 style="margin-top:0" id="form-title">Add Category</h3>
+            <div id="error" class="form-error hidden"></div>
+            <form id="category-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" class="input" required maxlength="60">
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" class="input" rows="3" maxlength="255"></textarea>
+                </div>
+                <div style="display:flex; gap:10px;">
+                    <button type="submit" class="btn">Save</button>
+                    <button type="button" class="btn btn-gray" id="clear-btn">Clear</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="../js/common.js"></script>
+<script src="../js/admin-categories.js"></script>
+</body>
+</html>

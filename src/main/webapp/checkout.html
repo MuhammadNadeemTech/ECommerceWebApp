@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content=".">
+    <title>Checkout | ShopEase</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+    <div class="container page">
+        <h1 class="page-title">Checkout</h1>
+        <div class="two-col">
+            <div class="card">
+                <h3>Shipping Details</h3>
+                <div id="error" class="form-error hidden"></div>
+                <form id="checkout-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="shippingName">Full Name</label>
+                            <input type="text" id="shippingName" class="input" required maxlength="100">
+                        </div>
+                        <div class="form-group">
+                            <label for="shippingPhone">Phone</label>
+                            <input type="tel" id="shippingPhone" class="input" required placeholder="0300-1234567" maxlength="12">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="shippingAddress">Address</label>
+                        <textarea id="shippingAddress" class="input" rows="3" required maxlength="255"
+                                  placeholder="House, street, area"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" class="input" required maxlength="60" list="cities">
+                        <datalist id="cities">
+                            <option>Lahore</option><option>Karachi</option><option>Islamabad</option>
+                            <option>Rawalpindi</option><option>Faisalabad</option><option>Multan</option>
+                            <option>Peshawar</option><option>Quetta</option>
+                        </datalist>
+                    </div>
+                    <div class="form-group">
+                        <label>Payment Method</label>
+                        <label class="muted"><input type="radio" checked disabled> Cash on Delivery</label>
+                    </div>
+                    <button type="submit" id="place-btn" class="btn btn-block">Place Order</button>
+                </form>
+            </div>
+            <div class="card" id="summary">Loading...</div>
+        </div>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

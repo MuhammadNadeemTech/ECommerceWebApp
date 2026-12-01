@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content=".">
+    <title>Login | ShopEase</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+    <div class="container">
+        <div class="card auth-box">
+            <h1>Login</h1>
+            <div id="error" class="form-error hidden"></div>
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="input" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" class="input" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn btn-block">Login</button>
+            </form>
+            <p class="muted">New here? <a id="register-link" href="register.html">Create an account</a></p>
+            <div class="demo-box">
+                <b>Demo accounts</b><br>
+                Customer: ali@example.com / customer123<br>
+                Admin: admin@shop.com / admin123
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content="..">
+    <title>Manage Products | ShopEase Admin</title>
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="container page">
+    <h1 class="page-title">Manage Products</h1>
+    <nav class="admin-nav">
+        <a href="index.html" class="">Dashboard</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="orders.html" class="">Orders</a>
+        <a href="categories.html" class="">Categories</a>
+    </nav>
+    <div class="toolbar">
+        <input type="search" id="search" class="input" placeholder="Search products..." style="flex:1; min-width:220px;">
+        <button class="btn" id="add-btn">+ Add Product</button>
+    </div>
+    <div class="card table-wrap">
+        <table class="table">
+            <thead>
+            <tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th class="text-right">Actions</th></tr>
+            </thead>
+            <tbody id="rows"></tbody>
+        </table>
+    </div>
+
+    <!-- add / edit pop-up -->
+    <div class="modal-bg hidden" id="modal">
+        <div class="card modal">
+            <h2 id="modal-title">Add Product</h2>
+            <div id="error" class="form-error hidden"></div>
+            <form id="product-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Product Name</label>
+                    <input type="text" id="name" class="input" required maxlength="150">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="categoryId">Category</label>
+                        <select id="categoryId" class="input"></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="imageUrl">Image URL</label>
+                        <input type="text" id="imageUrl" class="input" maxlength="255" placeholder="images/products/p1.svg or https://...">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="price">Price (Rs)</label>
+                        <input type="number" id="price" class="input" min="1" step="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="stock">Stock</label>
+                        <input type="number" id="stock" class="input" min="0" step="1" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" class="input" rows="3" maxlength="2000"></textarea>
+                </div>
+                <div class="form-group">
+                    <label><input type="checkbox" id="active" checked> Show this product in the shop</label>
+                </div>
+                <div style="display:flex; gap:10px;">
+                    <button type="submit" class="btn">Save</button>
+                    <button type="button" class="btn btn-gray" id="cancel-btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="../js/common.js"></script>
+<script src="../js/admin-products.js"></script>
+</body>
+</html>

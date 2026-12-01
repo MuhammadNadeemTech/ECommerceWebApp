@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content="..">
+    <title>Manage Orders | ShopEase Admin</title>
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="container page">
+    <h1 class="page-title">Manage Orders</h1>
+    <nav class="admin-nav">
+        <a href="index.html" class="">Dashboard</a>
+        <a href="products.html" class="">Products</a>
+        <a href="orders.html" class="active">Orders</a>
+        <a href="categories.html" class="">Categories</a>
+    </nav>
+    <div class="toolbar">
+        <label for="status-filter"><b>Show:</b></label>
+        <select id="status-filter" class="input">
+            <option value="">All orders</option>
+            <option value="PENDING">Pending</option>
+            <option value="CONFIRMED">Confirmed</option>
+            <option value="SHIPPED">Shipped</option>
+            <option value="DELIVERED">Delivered</option>
+            <option value="CANCELLED">Cancelled</option>
+        </select>
+        <span class="muted" id="count"></span>
+    </div>
+    <div class="card table-wrap">
+        <table class="table">
+            <thead>
+            <tr><th>Order #</th><th>Customer</th><th>Date</th><th>City</th><th>Total</th><th>Status</th><th>Change Status</th><th></th></tr>
+            </thead>
+            <tbody id="rows"></tbody>
+        </table>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="../js/common.js"></script>
+<script src="../js/admin-orders.js"></script>
+</body>
+</html>

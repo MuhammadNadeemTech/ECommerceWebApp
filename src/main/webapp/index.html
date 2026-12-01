@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content=".">
+    <title>Shop | ShopEase</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <h1>Everything you need, delivered to your door</h1>
+            <p>Electronics, fashion, books and more &middot; Cash on Delivery all over Pakistan</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- search + sort -->
+        <div class="filters">
+            <input type="search" id="search" class="input search" placeholder="Search products...">
+            <select id="sort" class="input">
+                <option value="newest">Newest first</option>
+                <option value="price_asc">Price: low to high</option>
+                <option value="price_desc">Price: high to low</option>
+                <option value="name">Name A - Z</option>
+            </select>
+        </div>
+
+        <!-- category buttons (filled by JavaScript) -->
+        <div class="chips" id="categories"></div>
+
+        <p class="muted" id="result-count"></p>
+        <div class="grid" id="products"></div>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

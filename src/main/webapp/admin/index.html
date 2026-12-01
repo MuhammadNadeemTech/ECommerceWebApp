@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="base" content="..">
+    <title>Admin Dashboard | ShopEase Admin</title>
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="container page">
+    <h1 class="page-title">Admin Dashboard</h1>
+    <nav class="admin-nav">
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="products.html" class="">Products</a>
+        <a href="orders.html" class="">Orders</a>
+        <a href="categories.html" class="">Categories</a>
+    </nav>
+    <div class="stats" id="stats"></div>
+
+    <div class="two-col">
+        <div class="card table-wrap">
+            <h3 style="margin-top:0">Recent Orders</h3>
+            <div id="recent"></div>
+        </div>
+        <div>
+            <div class="card" style="margin-bottom:20px;">
+                <h3 style="margin-top:0">Best Sellers</h3>
+                <div id="top"></div>
+            </div>
+            <div class="card">
+                <h3 style="margin-top:0">Low Stock (5 or less)</h3>
+                <div id="low"></div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="../js/common.js"></script>
+<script src="../js/admin-dashboard.js"></script>
+</body>
+</html>
